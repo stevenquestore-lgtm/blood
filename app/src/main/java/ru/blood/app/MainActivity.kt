@@ -88,6 +88,7 @@ fun BloodApp() {
                 else -> MoreScreen(Modifier.padding(padding), onOpen = { section = it })
             }
         }
+        UpdateNotice()
     }
 }
 
