@@ -12,8 +12,11 @@ android {
         applicationId = "ru.blood.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1)
-        versionName = System.getenv("GITHUB_REF_NAME")?.removePrefix("v") ?: "1.0.0"
+        val releaseVersion = System.getenv("GITHUB_REF_NAME")?.removePrefix("v") ?: "1.0.0"
+        val versionParts = releaseVersion.split(".").map { it.toIntOrNull() ?: 0 }
+        versionCode = (versionParts.getOrElse(0) { 1 } * 1_000_000) +
+            (versionParts.getOrElse(1) { 0 } * 1_000) + versionParts.getOrElse(2) { 0 }
+        versionName = releaseVersion
     }
 
     buildFeatures { compose = true }
