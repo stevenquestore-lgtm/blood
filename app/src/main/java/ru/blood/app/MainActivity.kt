@@ -115,8 +115,7 @@ private fun HomeScreen(modifier: Modifier, onOpen: (String) -> Unit) {
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("❄  ЗИМНИЙ СЕЗОН  ❄", color = Color(0xFFFFC5C9), fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 2.sp)
-                    Text("Твой блиц.
-Твои правила.", color = Snow, fontSize = 30.sp, lineHeight = 34.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("Твой блиц.\nТвои правила.", color = Snow, fontSize = 30.sp, lineHeight = 34.sp, fontWeight = FontWeight.ExtraBold)
                     Text("Статистика, техника и разбор боёв — в одном месте.", color = Color(0xFFD4D8E0), fontSize = 13.sp)
                     Button(onClick = { onOpen("Игроки") }, colors = ButtonDefaults.buttonColors(containerColor = BloodRed)) {
                         Text("Найти игрока", fontWeight = FontWeight.Bold)
