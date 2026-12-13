@@ -80,12 +80,12 @@ fun BloodApp() {
                 "Игроки" -> PlayersScreen(Modifier.padding(padding))
                 "Танки" -> TanksScreen(Modifier.padding(padding))
                 "Бои" -> BattlesScreen(Modifier.padding(padding))
-                else -> MoreScreen(Modifier.padding(padding), onOpen = { section = it })
                 "Броня" -> InfoScreen("Броня", "Раздел брони подготовлен. Подключение достоверных игровых характеристик — следующий этап.")
                 "Карты" -> InfoScreen("Карты", "Тактические карты и заметки по позициям появятся в следующих обновлениях.")
                 "Новости" -> InfoScreen("Новости", "Здесь будет лента обновлений Tanks Blitz и новостей BLOOD.")
                 "Сравнение" -> InfoScreen("Сравнение танков", "Выбери две машины, чтобы сравнить характеристики. Каталог данных подключим отдельно.")
                 "Реплеи" -> InfoScreen("Реплеи", "Можно будет добавлять файлы повторов и хранить ссылки на лучшие бои. Сам проигрыватель зависит от формата клиента игры.")
+                else -> MoreScreen(Modifier.padding(padding), onOpen = { section = it })
             }
         }
     }
